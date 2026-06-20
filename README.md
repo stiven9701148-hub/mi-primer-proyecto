@@ -1,14 +1,14 @@
 # Mi Primer Proyecto
 
-Bienvenido a este repositorio. Aqui encontraras ejemplos y notas de aprendizaje.
+Bienvenido a este repositorio. Aquí encontrarás ejemplos y notas de aprendizaje.
 
 ## Contenido
 
-- Notas de practica
+- Notas de práctica
 - Ejercicios resueltos
-- Recursos utiles
+- Recursos útiles
 
-## Como usar
+## Cómo usar
 
 1. Clona el repositorio
 2. Explora los archivos
